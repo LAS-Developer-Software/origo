@@ -1,11 +1,11 @@
 gitea-theme-meta-info {
-  --theme-display-name: "Light";
+  --theme-display-name: "VIRIDIS";
   --theme-color-scheme: "light";
 }
 
 :root {
   --is-dark-theme: false;
-  --color-primary: #4183c4;
+  --color-primary: #2d5a3d;
   --color-primary-contrast: #ffffff;
   --color-primary-dark-1: color-mix(in srgb, var(--color-primary) 90%, black);
   --color-primary-dark-2: color-mix(in srgb, var(--color-primary) 80%, black);
@@ -32,7 +32,7 @@ gitea-theme-meta-info {
   --color-primary-alpha-90: color-mix(in srgb, var(--color-primary) 90%, transparent);
   --color-primary-hover: var(--color-primary-dark-1);
   --color-primary-active: var(--color-primary-dark-2);
-  --color-secondary: #d0d7de;
+  --color-secondary: #d6e2d7;
   --color-secondary-dark-1: color-mix(in srgb, var(--color-secondary) 96%, var(--color-text-dark));
   --color-secondary-dark-2: color-mix(in srgb, var(--color-secondary) 89%, var(--color-text-dark));
   --color-secondary-dark-3: color-mix(in srgb, var(--color-secondary) 74%, var(--color-text-dark));
@@ -156,7 +156,7 @@ gitea-theme-meta-info {
   /* other colors */
   --color-grey: color-mix(in srgb, var(--color-secondary) 51%, var(--color-text-dark));
   --color-grey-light: color-mix(in srgb, var(--color-secondary) 60%, var(--color-text-dark));
-  --color-gold: #a1882b;
+  --color-gold: #c9a86a;
   --color-white: #ffffff;
   --color-diff-added-fg: #217938;
   --color-diff-added-linenum-bg: #aceebb;
@@ -201,19 +201,19 @@ gitea-theme-meta-info {
   --color-orange-badge-bg: color-mix(in srgb, var(--color-orange-badge) 10%, transparent);
   --color-orange-badge-hover-bg: color-mix(in srgb, var(--color-orange-badge) 30%, transparent);
   --color-git: #f05133;
-  --color-logo: #609926;
+  --color-logo: #2d5a3d;
   /* target-based colors */
-  --color-body: #ffffff;
-  --color-box-header: color-mix(in srgb, var(--color-secondary) 30%, white);
+  --color-body: #faf6ed;
+  --color-box-header: #f3f7f1;
   --color-box-body: #ffffff;
   --color-box-body-highlight: color-mix(in srgb, var(--color-primary) 9%, var(--color-body));
-  --color-text-dark: #01050a;
-  --color-text: color-mix(in srgb, var(--color-text-dark) 89%, var(--color-secondary));
+  --color-text-dark: #1a1a1a;
+  --color-text: #1a1a1a;
   --color-text-light: color-mix(in srgb, var(--color-text-dark) 77%, var(--color-secondary));
   --color-text-light-1: color-mix(in srgb, var(--color-text-dark) 69%, var(--color-secondary));
   --color-text-light-2: color-mix(in srgb, var(--color-text-dark) 56%, var(--color-secondary));
   --color-text-light-3: color-mix(in srgb, var(--color-text-dark) 44%, var(--color-secondary));
-  --color-footer: var(--color-nav-bg);
+  --color-footer: var(--color-body);
   --color-timeline: #d0d7de;
   --color-input-text: var(--color-text-dark);
   --color-input-background: #fff;
@@ -225,7 +225,7 @@ gitea-theme-meta-info {
   --color-hover-opaque: color-mix(in srgb, var(--color-secondary) 30%, white);
   --color-active: #00001714;
   --color-menu: color-mix(in srgb, var(--color-secondary) 14%, white);
-  --color-card: color-mix(in srgb, var(--color-secondary) 14%, white);
+  --color-card: #ffffff;
   --color-markup-table-row: #0030600a;
   --color-markup-code-block: #00306010;
   --color-markup-code-inline: #00306012;
@@ -244,15 +244,15 @@ gitea-theme-meta-info {
   --color-reaction-active-bg: var(--color-primary-light-6);
   --color-tooltip-text: #fbfdff;
   --color-tooltip-bg: color-mix(in srgb, var(--color-text-dark) 83%, var(--color-secondary));
-  --color-nav-bg: color-mix(in srgb, var(--color-secondary) 18%, white);
+  --color-nav-bg: #ffffff;
   --color-nav-hover-bg: var(--color-secondary-light-1);
   --color-nav-text: var(--color-text);
-  --color-secondary-nav-bg: color-mix(in srgb, var(--color-secondary) 13%, white);
+  --color-secondary-nav-bg: #f3f7f1;
   --color-label-text: var(--color-text);
   --color-label-bg: color-mix(in srgb, var(--color-label-active-bg) 30%, transparent);
   --color-label-hover-bg: color-mix(in srgb, var(--color-label-active-bg) 63%, transparent);
   --color-label-active-bg: #949da6ff;
-  --color-accent: var(--color-primary-light-1);
+  --color-accent: #7bae7f;
   --color-small-accent: var(--color-primary-light-6);
   --color-highlight-fg: #eed200;
   --color-highlight-bg: #f5efc5;

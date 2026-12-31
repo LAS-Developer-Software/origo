@@ -27,6 +27,20 @@
   vertical-align: bottom;
 }
 
+.home .hero .home-get-started {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  border: 1px solid var(--color-primary);
+  background-color: var(--color-accent);
+  color: var(--color-text-dark);
+  font-weight: var(--font-weight-semibold);
+}
+
+.home .hero .home-get-started:hover {
+  background-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+}
+
 .home .hero.header {
   font-size: 20px;
 }
