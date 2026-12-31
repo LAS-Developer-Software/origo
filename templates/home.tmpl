@@ -8,6 +8,9 @@
 					{{AppName}}
 				</h1>
 				<h2 class="tw-text-balance">{{ctx.Locale.Tr "startpage.app_desc"}}</h2>
+				<a class="ui button home-get-started" href="{{if and (not .IsSigned) .ShowRegistrationButton}}{{AppSubUrl}}/user/sign_up{{else}}{{AppSubUrl}}/explore/repos{{end}}">
+					{{ctx.Locale.Tr "startpage.get_started"}}
+				</a>
 			</div>
 		</div>
 	</div>
@@ -17,7 +20,7 @@
 				{{svg "octicon-flame"}} {{ctx.Locale.Tr "startpage.install"}}
 			</h1>
 			<p class="large tw-text-balance">
-				{{ctx.Locale.Tr "startpage.install_desc" "https://docs.gitea.com/installation/install-from-binary" "https://github.com/go-gitea/gitea/tree/master/docker" "https://docs.gitea.com/installation/install-from-package"}}
+				{{ctx.Locale.Tr "startpage.install_desc" "https://github.com/LAS-Developer-Software/origo/releases" "https://github.com/LAS-Developer-Software/origo/tree/main/docker" "https://github.com/LAS-Developer-Software/origo/tree/main/docs"}}
 			</p>
 		</div>
 		<div class="eight wide center column">
@@ -43,7 +46,7 @@
 				{{svg "octicon-code"}} {{ctx.Locale.Tr "startpage.license"}}
 			</h1>
 			<p class="large tw-text-balance">
-				{{ctx.Locale.Tr "startpage.license_desc" "https://gitea.dev" "gitea.dev" "https://github.com/go-gitea/gitea"}}
+				{{ctx.Locale.Tr "startpage.license_desc" "https://github.com/LAS-Developer-Software/origo" "LAS-Developer-Software/origo" "https://github.com/LAS-Developer-Software/origo"}}
 			</p>
 		</div>
 	</div>
